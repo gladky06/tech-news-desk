@@ -1,17 +1,18 @@
 {
   "MSFT": {
-    "date": "2026-11-29",
-    "writtenAt": "2026-11-29T12:24:41Z",
-    "headline": "Quiet weekend: nothing new moves the model, the top stories are old or noise",
+    "date": "2026-11-30",
+    "writtenAt": "2026-11-30T12:24:46Z",
+    "headline": "Nothing new moves the model. The top stories are a week old or a deal that never happened",
     "paragraphs": [
-      "Nothing material happened in the last 36 hours. The highest scored story, Microsoft in talks with Chevron over a $7 billion Texas power plant, is a Bloomberg report from around March 31 that resurfaced. Chevron announced the signed 20 year power agreement on June 22, so it is already in the capex and data center cost picture and changes nothing today. The Microsoft 365 outage headlines repeat the preliminary report from November 16, and the options quote page and the piece on AI borrowing are noise.",
-      "Two items from earlier in the week are worth knowing, though neither changes a number. Utility Dive reports that Cheyenne Light filed agreements at FERC on November 24 to build grid infrastructure for three Microsoft data centers in Wyoming, with Microsoft paying the connection costs. That is a small step forward against the FY28 one point growth haircut for Texas and Wyoming permitting, but no megawatts, dollars or start dates were disclosed and FERC has not acted. Separately, Microsoft told customers it fixed a flaw in older Azure API Management tiers on November 19 after attackers used it to read stored secrets. No customer count, credits or lost contracts have been reported, so Intelligent Cloud revenue growth and the resilience thesis are unchanged."
+      "Nothing material happened in the last 36 hours. The five highest scored stories are all older news that resurfaced. The Chevron power plant talks date from March and the deal was signed in June. The data center story is from November 20 to 23, and the Microsoft 365 recovery goal was first reported by Reuters on November 24.",
+      "The two older stories are still worth understanding. Outlets citing the newswire IANS report that President Trump threatened penalties on US companies that build data centers overseas, and that Microsoft president Brad Smith answered on CBS on November 22 that everyday cloud services must sit close to customers. No order, rate or rule has been published, so this is a loud headline for now. If it became policy it would touch capex, cost of revenue including data center leases, and Intelligent Cloud revenue growth outside the US. On the outage, the one hour target comes from internal memos reported by Reuters, has no deadline and is not a service guarantee. No service credits or extra spending have been disclosed, so Productivity revenue growth and operating margin are unchanged.",
+      "The only fresh item is a report by The Information that Microsoft held talks in the past year to buy Substack as a way to help LinkedIn, and that the talks ended. No price was reported and no deal exists, so nothing changes in the model."
     ],
     "watch": [
-      "FERC's response to the Cheyenne Light filing, which asks for a December 24 effective date, and any energization dates for the three Wyoming sites",
-      "Microsoft's final post-incident report on the November 12 to 13 outage and any disclosed service credits, which would touch operating margin and Productivity revenue growth",
-      "Whether Microsoft says how many customers were hit by the Azure API Management flaw"
+      "Any written rule, executive order or Treasury action on overseas data centers, which would turn the penalty threat from a statement into a capex and Intelligent Cloud question",
+      "Disclosed service credits or added reliability spending from the November 12 to 13 outage, which would touch operating margin and Productivity revenue growth",
+      "FERC's response to the Cheyenne Light filing for three Wyoming data centers, which bears on the FY28 one point growth haircut for Texas and Wyoming permitting"
     ],
-    "note": "Confirmed by the companies: the Chevron deal (announced by Chevron on June 22 with a Microsoft quote, cost not disclosed), and the Azure flaw and its November 19 fix (Microsoft advisory and statement to BleepingComputer). Reported only: the Wyoming agreements (Utility Dive reading a redacted utility filing, no Microsoft comment) and any link between the Azure flaw and attacks on Norwegian energy firms. Headline only, articles not read: Nadella's reported remark that Copilot can run on models six months behind, the Windows 11 app removal story and the ARTEX hacking tool reports."
+    "note": "Confirmed by Microsoft: only a spokesperson's general statement to Reuters about preventing future disruptions, as relayed by Business Today. Reported only: Smith's CBS quotes (via IANS, no transcript read), the Code Red memos and one hour target (Reuters exclusive, read through TechRepublic and Business Today, which differ on whether the hour covers all outages or only urgent security fixes), the outage details (Windows Mode describing Microsoft's report to customers), and the Substack talks (The Information, paywalled, only the summary line read, no company comment). Headline only, articles not read: the Windows 11 Microsoft 365 app removal and the ARTEX hacking tool stories."
   }
 }
