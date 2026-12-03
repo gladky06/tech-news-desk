@@ -1,18 +1,18 @@
 {
   "MSFT": {
-    "date": "2026-12-02",
-    "writtenAt": "2026-12-02T12:25:05Z",
-    "headline": "Outlook outage may cut Microsoft 365 cloud growth 1 to 2 points, CNBC reports",
+    "date": "2026-12-03",
+    "writtenAt": "2026-12-03T12:25:07Z",
+    "headline": "Snowflake signs a bigger Azure deal and the EU nears a cloud ruling, model unchanged",
     "paragraphs": [
-      "CNBC reports that Judson Althoff, who runs Microsoft's commercial business, told a UBS conference on Tuesday that the November Outlook outage should take 1 to 2 percentage points off year over year revenue growth in Microsoft 365 Commercial Cloud, and that Microsoft will issue service credits to customers. The same report puts the lost revenue at more than $200 million at the low end, before currency effects, and nearly $500 million at the high end. This is the first time the company has put a size on the outage, which lasted almost a full day and hit Europe and Asia harder than the United States.",
-      "The assumption it touches is Productivity revenue growth, with a small knock to operating margin because credits reduce revenue while the costs stay. The outage fell in the December quarter, so it is reasonable to trim that one quarter, but as described it is a one time hit worth a fraction of one percent of annual revenue, not a change to the growth trend. It becomes material for the thesis that the stock is resilient only if customers start to leave or renew on worse terms, and nothing reported so far shows that.",
-      "The rest is loud but changes nothing in the model. Steve Eisman's claim that about 70% of big cloud AI revenue comes from OpenAI and Anthropic is his own estimate, first aired months ago with no data behind it, and it restates a concentration risk already tied to Intelligent Cloud revenue growth and the OpenAI stake value of $210B. In Aurora, Colorado, the Sentinel reports that Microsoft's data center application was accepted the same day the city passed a partial moratorium, so the project is exempt, which leaves capex plans and the FY28 one point growth haircut for Texas and Wyoming permitting unchanged."
+      "Snowflake said on Wednesday that it will make a multi-billion dollar commitment to spend on Microsoft Azure over about five years, up from an earlier commitment of $1 billion over five years. No exact figure was given. This supports Intelligent Cloud revenue growth because it adds to the contracted backlog, but a few billion dollars spread over five years is small next to the size of Azure, so it confirms the growth assumption without raising it.",
+      "Reuters reports, citing two people with direct knowledge, that the European Commission is set to name Microsoft's and Amazon's cloud services as gatekeepers under the Digital Markets Act, with a final decision likely in December. That would bring rules on data portability, interoperability and self-preferencing, plus new conditions the sources would not detail. It touches Intelligent Cloud revenue growth in Europe and the thesis that the stock is resilient, but it is not material yet because the decision is not final and the conditions are unknown.",
+      "Two other items are loud but change nothing in the model. The Outlook outage cost covered yesterday is still circulating, and a second summary now attributes the $200 million to $500 million range to CNBC's own estimate, with Judson Althoff giving only the 1 to 2 point hit to Microsoft 365 Commercial Cloud growth. Bloomberg reports that a Microsoft energy executive called Mexico a sleeping giant for powering data centers after meeting Pemex, which is exploratory with no deal or amount, so capex and the FY28 one point growth haircut for Texas and Wyoming permitting stay as they are."
     ],
     "watch": [
-      "Any written figure from Microsoft on the outage, in a filing or in guidance at the late January earnings call, covering lost revenue and service credits for the December quarter",
-      "Signs of customer churn or tougher renewal terms after the outage, the only route by which it would change Productivity revenue growth beyond one quarter",
-      "Aurora's public hearing on the Microsoft campus, where the new bans on evaporative cooling and tax incentives could raise the cost of the site"
+      "The European Commission's final gatekeeper decision on Azure, expected in December, and the specific conditions attached to it",
+      "Whether Microsoft's commercial backlog at the late January earnings call shows more large Azure commitments like Snowflake's",
+      "A written Microsoft figure for outage service credits in the December quarter, which would settle the size of the Productivity revenue growth hit"
     ],
-    "note": "Reported, not confirmed in writing by Microsoft: the Althoff remarks and the dollar range come from CNBC, which I read only through reposts (GuruFocus, TradingView, Venture Atlas) that disagree on whether the $200 million low end is Althoff's own number or CNBC's calculation, and Microsoft's own conference transcript was not found. Read directly: the Sentinel Colorado article on Aurora, which carries no Microsoft statement. The Eisman figure is his opinion as relayed by TipRanks, and the Yahoo Finance article was not read."
+    "note": "Confirmed by a company: the Snowflake commitment, read in Snowflake's own press release and earnings filing, with a quote from Microsoft's Judson Althoff but no dollar figure. Reported only: the EU gatekeeper decision (Reuters, two unnamed sources, Microsoft gave no new comment), the Mexico remarks (Bloomberg, read through a Rigzone repost) and the outage dollar range (CNBC, read only through a Stock Analysis summary because the CNBC page would not open)."
   }
 }
