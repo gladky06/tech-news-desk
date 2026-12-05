@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-05T14:12:41Z",
+ "updatedAt": "2026-12-05T21:59:22Z",
  "sources": [
   {
    "name": "Google News: Microsoft",
@@ -17,49 +17,49 @@
    "name": "Google News: Microsoft Azure",
    "ticker": "MSFT",
    "ok": true,
-   "count": 59
+   "count": 55
   },
   {
    "name": "Google News: Microsoft Copilot OR OpenAI",
    "ticker": "MSFT",
    "ok": true,
-   "count": 100
+   "count": 76
   },
   {
    "name": "Google News: Microsoft on reuters.com",
    "ticker": "MSFT",
    "ok": true,
-   "count": 23
+   "count": 16
   },
   {
    "name": "Google News: Microsoft on bloomberg.com",
    "ticker": "MSFT",
    "ok": true,
-   "count": 75
+   "count": 66
   },
   {
    "name": "Google News: Microsoft on wsj.com",
    "ticker": "MSFT",
    "ok": true,
-   "count": 27
+   "count": 20
   },
   {
    "name": "Google News: Microsoft on ft.com",
    "ticker": "MSFT",
    "ok": true,
-   "count": 8
+   "count": 3
   },
   {
    "name": "Google News: Microsoft on cnbc.com",
    "ticker": "MSFT",
    "ok": true,
-   "count": 16
+   "count": 19
   },
   {
    "name": "Google News: Microsoft on theinformation.com",
    "ticker": "MSFT",
    "ok": true,
-   "count": 5
+   "count": 3
   },
   {
    "name": "https://blogs.microsoft.com/feed/",
