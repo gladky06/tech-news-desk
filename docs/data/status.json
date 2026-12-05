@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-04T23:29:29Z",
+ "updatedAt": "2026-12-05T04:41:20Z",
  "sources": [
   {
    "name": "Google News: Microsoft",
@@ -29,19 +29,19 @@
    "name": "Google News: Microsoft on reuters.com",
    "ticker": "MSFT",
    "ok": true,
-   "count": 22
+   "count": 26
   },
   {
    "name": "Google News: Microsoft on bloomberg.com",
    "ticker": "MSFT",
    "ok": true,
-   "count": 94
+   "count": 85
   },
   {
    "name": "Google News: Microsoft on wsj.com",
    "ticker": "MSFT",
    "ok": true,
-   "count": 37
+   "count": 36
   },
   {
    "name": "Google News: Microsoft on ft.com",
@@ -53,13 +53,13 @@
    "name": "Google News: Microsoft on cnbc.com",
    "ticker": "MSFT",
    "ok": true,
-   "count": 29
+   "count": 27
   },
   {
    "name": "Google News: Microsoft on theinformation.com",
    "ticker": "MSFT",
    "ok": true,
-   "count": 9
+   "count": 7
   },
   {
    "name": "https://blogs.microsoft.com/feed/",
