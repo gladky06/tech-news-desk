@@ -1,18 +1,18 @@
 {
   "MSFT": {
-    "date": "2026-12-03",
-    "writtenAt": "2026-12-03T12:25:07Z",
-    "headline": "Snowflake signs a bigger Azure deal and the EU nears a cloud ruling, model unchanged",
+    "date": "2026-12-06",
+    "writtenAt": "2026-12-06T12:25:04Z",
+    "headline": "Quiet weekend: a New Jersey noise suit names Microsoft, nothing changes the model",
     "paragraphs": [
-      "Snowflake said on Wednesday that it will make a multi-billion dollar commitment to spend on Microsoft Azure over about five years, up from an earlier commitment of $1 billion over five years. No exact figure was given. This supports Intelligent Cloud revenue growth because it adds to the contracted backlog, but a few billion dollars spread over five years is small next to the size of Azure, so it confirms the growth assumption without raising it.",
-      "Reuters reports, citing two people with direct knowledge, that the European Commission is set to name Microsoft's and Amazon's cloud services as gatekeepers under the Digital Markets Act, with a final decision likely in December. That would bring rules on data portability, interoperability and self-preferencing, plus new conditions the sources would not detail. It touches Intelligent Cloud revenue growth in Europe and the thesis that the stock is resilient, but it is not material yet because the decision is not final and the conditions are unknown.",
-      "Two other items are loud but change nothing in the model. The Outlook outage cost covered yesterday is still circulating, and a second summary now attributes the $200 million to $500 million range to CNBC's own estimate, with Judson Althoff giving only the 1 to 2 point hit to Microsoft 365 Commercial Cloud growth. Bloomberg reports that a Microsoft energy executive called Mexico a sleeping giant for powering data centers after meeting Pemex, which is exploratory with no deal or amount, so capex and the FY28 one point growth haircut for Texas and Wyoming permitting stay as they are."
+      "Nothing material happened this weekend. The newest item is a proposed class action filed in federal court in New Jersey by three neighbors of the Vineland data center, which the Philadelphia Inquirer says is the first suit there to name Microsoft and Nebius alongside the developer DataOne. The site supplies Microsoft with AI computing power under its roughly $17 billion Nebius contract, and the claims are negligence and nuisance over generator noise, seeking an end to the noise and compensation.",
+      "For the model this touches capex and cost of revenue including data center leases, because rented capacity like Nebius is how Microsoft adds Azure supply without building it, and so it also feeds Intelligent Cloud revenue growth. One 300 megawatt site and a nuisance claim are too small to move either assumption. A headline saying the contract is \"at risk\" comes from a low quality outlet and no article read supports it. The broader pattern of local pushback, including Aurora, Colorado passing a data center moratorium days after Microsoft filed plans for four buildings there, is the same kind of risk the FY28 one point growth haircut for Texas and Wyoming permitting already covers.",
+      "The other loud items change nothing. Researchers at Cato Networks described three zero click data theft flaws in Microsoft 365 Copilot, but BleepingComputer reports all were patched by mid November with no known attacks. Microsoft now sells extra Copilot credits to Premium and Pro subscribers in the US, which is too small to move Productivity revenue growth. Anthropic joining the Nasdaq 100 on December 21 has no bearing on the OpenAI stake value of $210B, and the Snowflake and Outlook outage stories still circulating were covered earlier in the week."
     ],
     "watch": [
-      "The European Commission's final gatekeeper decision on Azure, expected in December, and the specific conditions attached to it",
-      "Whether Microsoft's commercial backlog at the late January earnings call shows more large Azure commitments like Snowflake's",
-      "A written Microsoft figure for outage service credits in the December quarter, which would settle the size of the Productivity revenue growth hit"
+      "Whether the Vineland court orders the generators limited or shut, which would be the point where leased capacity and Azure supply are actually affected",
+      "The European Commission's final gatekeeper decision on Azure, still expected in December, and the conditions attached",
+      "Any Microsoft disclosure of Copilot credit prices or uptake, the first hint of usage based revenue in Productivity"
     ],
-    "note": "Confirmed by a company: the Snowflake commitment, read in Snowflake's own press release and earnings filing, with a quote from Microsoft's Judson Althoff but no dollar figure. Reported only: the EU gatekeeper decision (Reuters, two unnamed sources, Microsoft gave no new comment), the Mexico remarks (Bloomberg, read through a Rigzone repost) and the outage dollar range (CNBC, read only through a Stock Analysis summary because the CNBC page would not open)."
+    "note": "Confirmed by Microsoft: the Copilot credits, read on its own support page (no prices or weekly limit numbers there, those details come from Neowin), and a general statement that it expects suppliers to meet legal obligations. Reported only: the Vineland lawsuit details (Philadelphia Inquirer, court filing not read, Microsoft did not address the allegations), the Copilot flaws and patches (BleepingComputer citing Cato Networks, no Microsoft statement), the Nasdaq 100 change (Reuters citing Nasdaq) and the Aurora plans (Data Center Dynamics). The \"deal at risk\" story is headline only, article not read."
   }
 }
