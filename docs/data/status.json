@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-10T01:26:43Z",
+ "updatedAt": "2026-12-10T15:56:59Z",
  "sources": [
   {
    "name": "Google News: Microsoft",
@@ -29,7 +29,7 @@
    "name": "Google News: Microsoft on reuters.com",
    "ticker": "MSFT",
    "ok": true,
-   "count": 80
+   "count": 34
   },
   {
    "name": "Google News: Microsoft on bloomberg.com",
@@ -41,25 +41,25 @@
    "name": "Google News: Microsoft on wsj.com",
    "ticker": "MSFT",
    "ok": true,
-   "count": 41
+   "count": 30
   },
   {
    "name": "Google News: Microsoft on ft.com",
    "ticker": "MSFT",
    "ok": true,
-   "count": 74
+   "count": 49
   },
   {
    "name": "Google News: Microsoft on cnbc.com",
    "ticker": "MSFT",
    "ok": true,
-   "count": 60
+   "count": 32
   },
   {
    "name": "Google News: Microsoft on theinformation.com",
    "ticker": "MSFT",
    "ok": true,
-   "count": 7
+   "count": 10
   },
   {
    "name": "https://blogs.microsoft.com/feed/",
@@ -71,7 +71,7 @@
    "name": "CNBC Technology",
    "ticker": "MSFT",
    "ok": true,
-   "count": 2
+   "count": 1
   },
   {
    "name": "TechCrunch",
@@ -89,13 +89,13 @@
    "name": "Ars Technica",
    "ticker": "MSFT",
    "ok": true,
-   "count": 3
+   "count": 2
   },
   {
    "name": "The Register",
    "ticker": "MSFT",
    "ok": true,
-   "count": 5
+   "count": 6
   },
   {
    "name": "SEC EDGAR",
@@ -106,22 +106,14 @@
  ],
  "prices": {
   "MSFT": {
-   "price": 476.88,
-   "date": "2026-12-08",
+   "price": 453.24,
+   "date": "2026-12-10",
    "source": "Yahoo Finance",
-   "d1": 3.99,
-   "d5": 0.3,
-   "m1": -10.13,
-   "ytd": -1.39,
+   "d1": -1.02,
+   "d5": -2.97,
+   "m1": -14.99,
+   "ytd": -6.28,
    "series": [
-    {
-     "d": "2026-06-04",
-     "c": 428.05
-    },
-    {
-     "d": "2026-06-05",
-     "c": 416.67
-    },
     {
      "d": "2026-06-08",
      "c": 411.74
@@ -633,6 +625,14 @@
     {
      "d": "2026-12-08",
      "c": 476.88
+    },
+    {
+     "d": "2026-12-09",
+     "c": 457.89
+    },
+    {
+     "d": "2026-12-10",
+     "c": 453.24
     }
    ]
   }
