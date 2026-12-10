@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-09T11:04:07Z",
+ "updatedAt": "2026-12-10T01:26:43Z",
  "sources": [
   {
    "name": "Google News: Microsoft",
@@ -29,7 +29,7 @@
    "name": "Google News: Microsoft on reuters.com",
    "ticker": "MSFT",
    "ok": true,
-   "count": 93
+   "count": 80
   },
   {
    "name": "Google News: Microsoft on bloomberg.com",
@@ -41,25 +41,25 @@
    "name": "Google News: Microsoft on wsj.com",
    "ticker": "MSFT",
    "ok": true,
-   "count": 35
+   "count": 41
   },
   {
    "name": "Google News: Microsoft on ft.com",
    "ticker": "MSFT",
    "ok": true,
-   "count": 100
+   "count": 74
   },
   {
    "name": "Google News: Microsoft on cnbc.com",
    "ticker": "MSFT",
    "ok": true,
-   "count": 65
+   "count": 60
   },
   {
    "name": "Google News: Microsoft on theinformation.com",
    "ticker": "MSFT",
    "ok": true,
-   "count": 5
+   "count": 7
   },
   {
    "name": "https://blogs.microsoft.com/feed/",
@@ -71,31 +71,31 @@
    "name": "CNBC Technology",
    "ticker": "MSFT",
    "ok": true,
-   "count": 1
+   "count": 2
   },
   {
    "name": "TechCrunch",
    "ticker": "MSFT",
    "ok": true,
-   "count": 2
+   "count": 0
   },
   {
    "name": "The Verge",
    "ticker": "MSFT",
    "ok": true,
-   "count": 2
+   "count": 1
   },
   {
    "name": "Ars Technica",
    "ticker": "MSFT",
    "ok": true,
-   "count": 2
+   "count": 3
   },
   {
    "name": "The Register",
    "ticker": "MSFT",
    "ok": true,
-   "count": 4
+   "count": 5
   },
   {
    "name": "SEC EDGAR",
