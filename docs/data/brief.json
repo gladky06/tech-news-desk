@@ -1,18 +1,18 @@
 {
   "MSFT": {
-    "date": "2026-12-09",
-    "writtenAt": "2026-12-09T12:24:56Z",
-    "headline": "EU puts Azure under gatekeeper rules, a new risk to cloud growth from mid 2027",
+    "date": "2026-12-10",
+    "writtenAt": "2026-12-10T12:24:39Z",
+    "headline": "Nothing material today: a patched server flaw and an unconfirmed China cloud report",
     "paragraphs": [
-      "The European Commission confirmed on December 8 that it has designated Microsoft Azure and Amazon Web Services as the first cloud gatekeepers under the Digital Markets Act, with six months to comply. Reuters reports the duties include data portability, no penalties that make it hard for customers to end contracts, and a ban on using data from services hosted on the cloud to compete with them. A Microsoft spokesperson told Reuters the decision ignores Google Cloud and risks distorting competition, while Amazon says it will appeal.",
-      "This touches Intelligent Cloud revenue growth, because easier switching in Europe could weaken Azure's pricing power and customer lock in. It is a real new risk but not yet a number: the Commission has not spelled out how the rules apply to cloud, a third investigation is still open, and nothing binds before about June 2027. The model's only regulatory haircut is the FY28 one point for Texas and Wyoming permitting, and this EU risk is not in it, so no assumption changes today.",
-      "The rest is loud and changes nothing in the model: Brad Smith's call for mandatory government safety testing of frontier AI is a policy proposal on Microsoft's own blog with no cost figure, and the \"67% lower cost per task\" Copilot claim dates from last week with no pricing or revenue attached. The Exchange zero day is in Exchange Server software that customers run themselves, and BleepingComputer's report does not mention the cloud service, so it is not a repeat of the Outlook credits hit to Productivity revenue growth. There is nothing new on the OpenAI stake value of $210B."
+      "Nothing in the last 36 hours changes a model assumption. The most solid new item is a security one: Reuters reports that the UK's National Cyber Security Centre warned on December 9 of active attacks on a critical flaw in ASP.NET, Microsoft software used to run websites, with the security firm Huntress seeing about 400 servers at 200 organisations hit. Microsoft released a fix on December 8, and Reuters does not say that Azure or Microsoft 365 are affected, so this is a risk for customers who are slow to patch, not a customer credits hit to Productivity revenue growth.",
+      "The report that US officials are examining whether Microsoft and Amazon let Chinese firms reach restricted AI chips through cloud rental comes from one newsletter, Culpium, with unnamed sources, no agency named and no comment from either company. If it became a formal case it would touch Intelligent Cloud revenue growth, but today it is not a number. The top scored story, a lawsuit by New Jersey residents over generator noise at the Vineland site behind Microsoft's $17.4B Nebius capacity contract, is a week old with no court ruling, so capex and cost of revenue including data center leases are unchanged.",
+      "The rest is loud and changes nothing: the OpenAI revenue pieces repeat last week's report and add nothing on the $210B stake value, the Outlook outage headline is a November story resurfacing, and today's dividend is routine. Secondary outlets say 5% to 8% of eligible staff in some units took the voluntary exit offer, which is too loosely sourced to move operating margin."
     ],
     "watch": [
-      "Whether Microsoft appeals the EU designation like Amazon, and when the Commission says what cloud compliance means in practice, especially any interoperability rules",
-      "The acceptance count for the voluntary exit offer after today's US deadline. No figure is out yet, and well above the under 5% CNBC reports Microsoft expects would mean a bigger one time charge and lower operating costs later",
-      "A permanent patch for the Exchange Server flaw, and any sign the attacks reach Microsoft's hosted email, which would bring customer credits back into play"
+      "Any named US agency, subpoena or Microsoft comment on the China cloud access report. Until then it is a single source story",
+      "A Microsoft figure for voluntary exit acceptances and the one time charge. Staff can reportedly still withdraw until December 16",
+      "Whether the ASP.NET attacks or the still open Exchange Server flaw are shown to reach Microsoft's hosted services, which would bring customer credits into play"
     ],
-    "note": "Confirmed: the EU designation and six month deadline (Commission press release, read), Brad Smith's proposals (Microsoft blog, read) and active exploitation of the Exchange flaw (Microsoft's advisory as quoted by BleepingComputer, read); reported only: the specific EU duties, Microsoft's reaction and Amazon's appeal (Reuters via Business Standard, read), the under 5% buyout expectation (CNBC via StockAnalysis), and Nadella's Copilot Fusion claim (TIKR summary of his X post and an Artificial Analysis benchmark, originals not read)."
+    "note": "Confirmed: nothing new by Microsoft itself today; the UK warning, the December 8 patch and the Huntress count are from Reuters (via Yahoo Finance, read), where Microsoft had not yet commented. Reported only: the US look at cloud access for Chinese firms (Culpium, via OODA Loop and explainx summaries, original not read), the Vineland lawsuit details (Blockspace, read, court filing not read), and the 5% to 8% buyout uptake (Wisevoter citing HR Katha, original not read)."
   }
 }
