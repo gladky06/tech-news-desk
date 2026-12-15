@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-14T10:10:58Z",
+ "updatedAt": "2026-12-15T07:54:47Z",
  "sources": [
   {
    "name": "Google News: Microsoft",
@@ -11,7 +11,7 @@
    "name": "Google News: MSFT stock",
    "ticker": "MSFT",
    "ok": true,
-   "count": 100
+   "count": 89
   },
   {
    "name": "Google News: Microsoft Azure",
@@ -23,25 +23,25 @@
    "name": "Google News: Microsoft Copilot OR OpenAI",
    "ticker": "MSFT",
    "ok": true,
-   "count": 46
+   "count": 57
   },
   {
    "name": "Google News: Microsoft on reuters.com",
    "ticker": "MSFT",
    "ok": true,
-   "count": 23
+   "count": 33
   },
   {
    "name": "Google News: Microsoft on bloomberg.com",
    "ticker": "MSFT",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 100
   },
   {
    "name": "Google News: Microsoft on wsj.com",
    "ticker": "MSFT",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 85
   },
   {
    "name": "Google News: Microsoft on ft.com",
@@ -53,13 +53,13 @@
    "name": "Google News: Microsoft on cnbc.com",
    "ticker": "MSFT",
    "ok": true,
-   "count": 35
+   "count": 45
   },
   {
    "name": "Google News: Microsoft on theinformation.com",
    "ticker": "MSFT",
    "ok": true,
-   "count": 3
+   "count": 6
   },
   {
    "name": "https://blogs.microsoft.com/feed/",
@@ -77,7 +77,7 @@
    "name": "TechCrunch",
    "ticker": "MSFT",
    "ok": true,
-   "count": 0
+   "count": 3
   },
   {
    "name": "The Verge",
@@ -89,13 +89,13 @@
    "name": "Ars Technica",
    "ticker": "MSFT",
    "ok": true,
-   "count": 0
+   "count": 2
   },
   {
    "name": "The Register",
    "ticker": "MSFT",
    "ok": true,
-   "count": 7
+   "count": 9
   },
   {
    "name": "SEC EDGAR",
@@ -106,18 +106,14 @@
  ],
  "prices": {
   "MSFT": {
-   "price": 439.91,
-   "date": "2026-12-11",
+   "price": 428.19,
+   "date": "2026-12-14",
    "source": "Yahoo Finance",
-   "d1": -0.38,
-   "d5": -2.24,
-   "m1": -15.59,
-   "ytd": -9.04,
+   "d1": -2.66,
+   "d5": -6.62,
+   "m1": -18.13,
+   "ytd": -11.46,
    "series": [
-    {
-     "d": "2026-06-09",
-     "c": 403.41
-    },
     {
      "d": "2026-06-10",
      "c": 397.36
@@ -633,6 +629,10 @@
     {
      "d": "2026-12-11",
      "c": 439.91
+    },
+    {
+     "d": "2026-12-14",
+     "c": 428.19
     }
    ]
   }
