@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-16T03:39:34Z",
+ "updatedAt": "2026-12-16T15:17:19Z",
  "sources": [
   {
    "name": "Google News: Microsoft",
@@ -29,7 +29,7 @@
    "name": "Google News: Microsoft on reuters.com",
    "ticker": "MSFT",
    "ok": true,
-   "count": 47
+   "count": 55
   },
   {
    "name": "Google News: Microsoft on bloomberg.com",
@@ -41,19 +41,19 @@
    "name": "Google News: Microsoft on wsj.com",
    "ticker": "MSFT",
    "ok": true,
-   "count": 65
+   "count": 70
   },
   {
    "name": "Google News: Microsoft on ft.com",
    "ticker": "MSFT",
    "ok": true,
-   "count": 16
+   "count": 15
   },
   {
    "name": "Google News: Microsoft on cnbc.com",
    "ticker": "MSFT",
    "ok": true,
-   "count": 58
+   "count": 41
   },
   {
    "name": "Google News: Microsoft on theinformation.com",
@@ -71,7 +71,7 @@
    "name": "CNBC Technology",
    "ticker": "MSFT",
    "ok": true,
-   "count": 2
+   "count": 0
   },
   {
    "name": "TechCrunch",
@@ -83,19 +83,19 @@
    "name": "The Verge",
    "ticker": "MSFT",
    "ok": true,
-   "count": 1
+   "count": 0
   },
   {
    "name": "Ars Technica",
    "ticker": "MSFT",
    "ok": true,
-   "count": 2
+   "count": 1
   },
   {
    "name": "The Register",
    "ticker": "MSFT",
    "ok": true,
-   "count": 8
+   "count": 7
   },
   {
    "name": "SEC EDGAR",
@@ -106,22 +106,14 @@
  ],
  "prices": {
   "MSFT": {
-   "price": 428.19,
-   "date": "2026-12-14",
+   "price": 421.2,
+   "date": "2026-12-16",
    "source": "Yahoo Finance",
-   "d1": -2.66,
-   "d5": -6.62,
-   "m1": -18.13,
-   "ytd": -11.46,
+   "d1": -0.26,
+   "d5": -8.01,
+   "m1": -18.69,
+   "ytd": -12.91,
    "series": [
-    {
-     "d": "2026-06-10",
-     "c": 397.36
-    },
-    {
-     "d": "2026-06-11",
-     "c": 390.34
-    },
     {
      "d": "2026-06-12",
      "c": 390.74
@@ -633,6 +625,14 @@
     {
      "d": "2026-12-14",
      "c": 428.19
+    },
+    {
+     "d": "2026-12-15",
+     "c": 422.28
+    },
+    {
+     "d": "2026-12-16",
+     "c": 421.2
     }
    ]
   }
