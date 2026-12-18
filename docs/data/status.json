@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-18T06:27:54Z",
+ "updatedAt": "2026-12-18T13:16:09Z",
  "sources": [
   {
    "name": "Google News: Microsoft",
@@ -28,8 +28,8 @@
   {
    "name": "Google News: Microsoft on reuters.com",
    "ticker": "MSFT",
-   "ok": true,
-   "count": 76
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Google News: Microsoft on bloomberg.com",
@@ -41,7 +41,7 @@
    "name": "Google News: Microsoft on wsj.com",
    "ticker": "MSFT",
    "ok": true,
-   "count": 28
+   "count": 22
   },
   {
    "name": "Google News: Microsoft on ft.com",
@@ -53,13 +53,13 @@
    "name": "Google News: Microsoft on cnbc.com",
    "ticker": "MSFT",
    "ok": true,
-   "count": 34
+   "count": 28
   },
   {
    "name": "Google News: Microsoft on theinformation.com",
    "ticker": "MSFT",
-   "ok": true,
-   "count": 12
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "name": "https://blogs.microsoft.com/feed/",
@@ -95,7 +95,7 @@
    "name": "The Register",
    "ticker": "MSFT",
    "ok": true,
-   "count": 3
+   "count": 2
   },
   {
    "name": "SEC EDGAR",
