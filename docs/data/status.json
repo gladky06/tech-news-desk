@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-18T13:16:09Z",
+ "updatedAt": "2026-12-18T18:21:09Z",
  "sources": [
   {
    "name": "Google News: Microsoft",
@@ -16,8 +16,8 @@
   {
    "name": "Google News: Microsoft Azure",
    "ticker": "MSFT",
-   "ok": true,
-   "count": 100
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Google News: Microsoft Copilot OR OpenAI",
@@ -28,8 +28,8 @@
   {
    "name": "Google News: Microsoft on reuters.com",
    "ticker": "MSFT",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 100
   },
   {
    "name": "Google News: Microsoft on bloomberg.com",
@@ -41,25 +41,25 @@
    "name": "Google News: Microsoft on wsj.com",
    "ticker": "MSFT",
    "ok": true,
-   "count": 22
+   "count": 84
   },
   {
    "name": "Google News: Microsoft on ft.com",
    "ticker": "MSFT",
    "ok": true,
-   "count": 23
+   "count": 19
   },
   {
    "name": "Google News: Microsoft on cnbc.com",
    "ticker": "MSFT",
    "ok": true,
-   "count": 28
+   "count": 21
   },
   {
    "name": "Google News: Microsoft on theinformation.com",
    "ticker": "MSFT",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 10
   },
   {
    "name": "https://blogs.microsoft.com/feed/",
@@ -94,8 +94,8 @@
   {
    "name": "The Register",
    "ticker": "MSFT",
-   "ok": true,
-   "count": 2
+   "ok": false,
+   "error": "not well-formed (invalid token): line 7, column 22"
   },
   {
    "name": "SEC EDGAR",
@@ -106,18 +106,14 @@
  ],
  "prices": {
   "MSFT": {
-   "price": 439.2,
-   "date": "2026-12-17",
+   "price": 448.17,
+   "date": "2026-12-18",
    "source": "Yahoo Finance",
-   "d1": 4.0,
-   "d5": -0.54,
-   "m1": -13.24,
-   "ytd": -9.18,
+   "d1": 2.04,
+   "d5": 1.88,
+   "m1": -11.83,
+   "ytd": -7.33,
    "series": [
-    {
-     "d": "2026-06-15",
-     "c": 399.76
-    },
     {
      "d": "2026-06-16",
      "c": 393.83
@@ -633,6 +629,10 @@
     {
      "d": "2026-12-17",
      "c": 439.2
+    },
+    {
+     "d": "2026-12-18",
+     "c": 448.17
     }
    ]
   }
