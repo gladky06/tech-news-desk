@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-18T22:23:34Z",
+ "updatedAt": "2026-12-19T01:37:43Z",
  "sources": [
   {
    "name": "Google News: Microsoft",
@@ -29,13 +29,13 @@
    "name": "Google News: Microsoft on reuters.com",
    "ticker": "MSFT",
    "ok": true,
-   "count": 91
+   "count": 87
   },
   {
    "name": "Google News: Microsoft on bloomberg.com",
    "ticker": "MSFT",
    "ok": true,
-   "count": 93
+   "count": 68
   },
   {
    "name": "Google News: Microsoft on wsj.com",
@@ -47,13 +47,13 @@
    "name": "Google News: Microsoft on ft.com",
    "ticker": "MSFT",
    "ok": true,
-   "count": 18
+   "count": 19
   },
   {
    "name": "Google News: Microsoft on cnbc.com",
    "ticker": "MSFT",
    "ok": true,
-   "count": 25
+   "count": 24
   },
   {
    "name": "Google News: Microsoft on theinformation.com",
@@ -106,14 +106,18 @@
  ],
  "prices": {
   "MSFT": {
-   "price": 452.15,
-   "date": "2026-12-18",
+   "price": 439.2,
+   "date": "2026-12-17",
    "source": "Yahoo Finance",
-   "d1": 2.95,
-   "d5": 2.78,
-   "m1": -11.04,
-   "ytd": -6.51,
+   "d1": 4.0,
+   "d5": -0.54,
+   "m1": -13.24,
+   "ytd": -9.18,
    "series": [
+    {
+     "d": "2026-06-15",
+     "c": 399.76
+    },
     {
      "d": "2026-06-16",
      "c": 393.83
@@ -629,10 +633,6 @@
     {
      "d": "2026-12-17",
      "c": 439.2
-    },
-    {
-     "d": "2026-12-18",
-     "c": 452.15
     }
    ]
   }
