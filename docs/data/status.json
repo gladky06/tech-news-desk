@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19T07:45:21Z",
+ "updatedAt": "2026-12-19T14:01:27Z",
  "sources": [
   {
    "name": "Google News: Microsoft",
@@ -29,37 +29,37 @@
    "name": "Google News: Microsoft on reuters.com",
    "ticker": "MSFT",
    "ok": true,
-   "count": 89
+   "count": 73
   },
   {
    "name": "Google News: Microsoft on bloomberg.com",
    "ticker": "MSFT",
    "ok": true,
-   "count": 75
+   "count": 100
   },
   {
    "name": "Google News: Microsoft on wsj.com",
    "ticker": "MSFT",
    "ok": true,
-   "count": 17
+   "count": 13
   },
   {
    "name": "Google News: Microsoft on ft.com",
    "ticker": "MSFT",
    "ok": true,
-   "count": 16
+   "count": 14
   },
   {
    "name": "Google News: Microsoft on cnbc.com",
    "ticker": "MSFT",
    "ok": true,
-   "count": 19
+   "count": 21
   },
   {
    "name": "Google News: Microsoft on theinformation.com",
    "ticker": "MSFT",
    "ok": true,
-   "count": 9
+   "count": 7
   },
   {
    "name": "https://blogs.microsoft.com/feed/",
@@ -95,7 +95,7 @@
    "name": "The Register",
    "ticker": "MSFT",
    "ok": true,
-   "count": 2
+   "count": 1
   },
   {
    "name": "SEC EDGAR",
