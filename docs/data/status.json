@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T07:07:46Z",
+ "updatedAt": "2026-12-21T17:08:55Z",
  "sources": [
   {
    "name": "Google News: Microsoft",
@@ -17,19 +17,19 @@
    "name": "Google News: Microsoft Azure",
    "ticker": "MSFT",
    "ok": true,
-   "count": 61
+   "count": 57
   },
   {
    "name": "Google News: Microsoft Copilot OR OpenAI",
    "ticker": "MSFT",
    "ok": true,
-   "count": 50
+   "count": 52
   },
   {
    "name": "Google News: Microsoft on reuters.com",
    "ticker": "MSFT",
    "ok": true,
-   "count": 23
+   "count": 49
   },
   {
    "name": "Google News: Microsoft on bloomberg.com",
@@ -41,25 +41,25 @@
    "name": "Google News: Microsoft on wsj.com",
    "ticker": "MSFT",
    "ok": true,
-   "count": 7
+   "count": 16
   },
   {
    "name": "Google News: Microsoft on ft.com",
    "ticker": "MSFT",
    "ok": true,
-   "count": 9
+   "count": 13
   },
   {
    "name": "Google News: Microsoft on cnbc.com",
    "ticker": "MSFT",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 18
   },
   {
    "name": "Google News: Microsoft on theinformation.com",
    "ticker": "MSFT",
    "ok": true,
-   "count": 3
+   "count": 4
   },
   {
    "name": "https://blogs.microsoft.com/feed/",
@@ -71,7 +71,7 @@
    "name": "CNBC Technology",
    "ticker": "MSFT",
    "ok": true,
-   "count": 1
+   "count": 2
   },
   {
    "name": "TechCrunch",
@@ -83,7 +83,7 @@
    "name": "The Verge",
    "ticker": "MSFT",
    "ok": true,
-   "count": 0
+   "count": 2
   },
   {
    "name": "Ars Technica",
@@ -95,7 +95,7 @@
    "name": "The Register",
    "ticker": "MSFT",
    "ok": true,
-   "count": 1
+   "count": 2
   },
   {
    "name": "SEC EDGAR",
@@ -106,18 +106,14 @@
  ],
  "prices": {
   "MSFT": {
-   "price": 452.15,
-   "date": "2026-12-18",
+   "price": 461.19,
+   "date": "2026-12-21",
    "source": "Yahoo Finance",
-   "d1": 2.95,
-   "d5": 2.78,
-   "m1": -11.04,
-   "ytd": -6.51,
+   "d1": 2.0,
+   "d5": 7.71,
+   "m1": -7.45,
+   "ytd": -4.64,
    "series": [
-    {
-     "d": "2026-06-16",
-     "c": 393.83
-    },
     {
      "d": "2026-06-17",
      "c": 378.91
@@ -633,6 +629,10 @@
     {
      "d": "2026-12-18",
      "c": 452.15
+    },
+    {
+     "d": "2026-12-21",
+     "c": 461.19
     }
    ]
   }
