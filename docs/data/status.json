@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T00:40:20Z",
+ "updatedAt": "2026-12-21T07:07:46Z",
  "sources": [
   {
    "name": "Google News: Microsoft",
@@ -17,19 +17,19 @@
    "name": "Google News: Microsoft Azure",
    "ticker": "MSFT",
    "ok": true,
-   "count": 60
+   "count": 61
   },
   {
    "name": "Google News: Microsoft Copilot OR OpenAI",
    "ticker": "MSFT",
    "ok": true,
-   "count": 60
+   "count": 50
   },
   {
    "name": "Google News: Microsoft on reuters.com",
    "ticker": "MSFT",
    "ok": true,
-   "count": 15
+   "count": 23
   },
   {
    "name": "Google News: Microsoft on bloomberg.com",
@@ -41,19 +41,19 @@
    "name": "Google News: Microsoft on wsj.com",
    "ticker": "MSFT",
    "ok": true,
-   "count": 13
+   "count": 7
   },
   {
    "name": "Google News: Microsoft on ft.com",
    "ticker": "MSFT",
    "ok": true,
-   "count": 6
+   "count": 9
   },
   {
    "name": "Google News: Microsoft on cnbc.com",
    "ticker": "MSFT",
-   "ok": true,
-   "count": 12
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Google News: Microsoft on theinformation.com",
