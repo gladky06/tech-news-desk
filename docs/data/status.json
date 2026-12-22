@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T14:33:14Z",
+ "updatedAt": "2026-12-22T20:30:39Z",
  "sources": [
   {
    "name": "Google News: Microsoft",
@@ -17,19 +17,19 @@
    "name": "Google News: Microsoft Azure",
    "ticker": "MSFT",
    "ok": true,
-   "count": 59
+   "count": 75
   },
   {
    "name": "Google News: Microsoft Copilot OR OpenAI",
    "ticker": "MSFT",
    "ok": true,
-   "count": 67
+   "count": 88
   },
   {
    "name": "Google News: Microsoft on reuters.com",
    "ticker": "MSFT",
    "ok": true,
-   "count": 43
+   "count": 39
   },
   {
    "name": "Google News: Microsoft on bloomberg.com",
@@ -41,25 +41,25 @@
    "name": "Google News: Microsoft on wsj.com",
    "ticker": "MSFT",
    "ok": true,
-   "count": 17
+   "count": 23
   },
   {
    "name": "Google News: Microsoft on ft.com",
    "ticker": "MSFT",
    "ok": true,
-   "count": 15
+   "count": 16
   },
   {
    "name": "Google News: Microsoft on cnbc.com",
    "ticker": "MSFT",
    "ok": true,
-   "count": 19
+   "count": 23
   },
   {
    "name": "Google News: Microsoft on theinformation.com",
    "ticker": "MSFT",
    "ok": true,
-   "count": 7
+   "count": 5
   },
   {
    "name": "https://blogs.microsoft.com/feed/",
@@ -94,8 +94,8 @@
   {
    "name": "The Register",
    "ticker": "MSFT",
-   "ok": true,
-   "count": 4
+   "ok": false,
+   "error": "HTTP Error 403: Forbidden"
   },
   {
    "name": "SEC EDGAR",
@@ -106,13 +106,13 @@
  ],
  "prices": {
   "MSFT": {
-   "price": 457.7,
+   "price": 457.35,
    "date": "2026-12-22",
    "source": "Yahoo Finance",
-   "d1": -0.23,
-   "d5": 8.39,
-   "m1": -5.54,
-   "ytd": -5.36,
+   "d1": -0.31,
+   "d5": 8.3,
+   "m1": -5.61,
+   "ytd": -5.43,
    "series": [
     {
      "d": "2026-06-18",
@@ -632,7 +632,7 @@
     },
     {
      "d": "2026-12-22",
-     "c": 457.7
+     "c": 457.35
     }
    ]
   }
