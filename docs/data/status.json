@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T07:06:13Z",
+ "updatedAt": "2026-12-23T14:49:50Z",
  "sources": [
   {
    "name": "Google News: Microsoft",
@@ -17,7 +17,7 @@
    "name": "Google News: Microsoft Azure",
    "ticker": "MSFT",
    "ok": true,
-   "count": 77
+   "count": 82
   },
   {
    "name": "Google News: Microsoft Copilot OR OpenAI",
@@ -29,7 +29,7 @@
    "name": "Google News: Microsoft on reuters.com",
    "ticker": "MSFT",
    "ok": true,
-   "count": 45
+   "count": 36
   },
   {
    "name": "Google News: Microsoft on bloomberg.com",
@@ -41,25 +41,25 @@
    "name": "Google News: Microsoft on wsj.com",
    "ticker": "MSFT",
    "ok": true,
-   "count": 23
+   "count": 22
   },
   {
    "name": "Google News: Microsoft on ft.com",
    "ticker": "MSFT",
    "ok": true,
-   "count": 14
+   "count": 19
   },
   {
    "name": "Google News: Microsoft on cnbc.com",
    "ticker": "MSFT",
    "ok": true,
-   "count": 18
+   "count": 12
   },
   {
    "name": "Google News: Microsoft on theinformation.com",
    "ticker": "MSFT",
-   "ok": true,
-   "count": 3
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "name": "https://blogs.microsoft.com/feed/",
@@ -106,18 +106,14 @@
  ],
  "prices": {
   "MSFT": {
-   "price": 458.76,
-   "date": "2026-12-21",
+   "price": 459.11,
+   "date": "2026-12-23",
    "source": "Yahoo Finance",
-   "d1": 1.46,
-   "d5": 7.14,
-   "m1": -7.93,
-   "ytd": -5.14,
+   "d1": 0.08,
+   "d5": 8.72,
+   "m1": -5.24,
+   "ytd": -5.07,
    "series": [
-    {
-     "d": "2026-06-17",
-     "c": 378.91
-    },
     {
      "d": "2026-06-18",
      "c": 379.4
@@ -633,6 +629,10 @@
     {
      "d": "2026-12-21",
      "c": 458.76
+    },
+    {
+     "d": "2026-12-23",
+     "c": 459.11
     }
    ]
   }
