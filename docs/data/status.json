@@ -1,65 +1,65 @@
 {
- "updatedAt": "2026-12-28T00:56:04Z",
+ "updatedAt": "2026-12-28T07:57:45Z",
  "sources": [
   {
    "name": "Google News: Microsoft",
    "ticker": "MSFT",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 100
   },
   {
    "name": "Google News: MSFT stock",
    "ticker": "MSFT",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 56
   },
   {
    "name": "Google News: Microsoft Azure",
    "ticker": "MSFT",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 45
   },
   {
    "name": "Google News: Microsoft Copilot OR OpenAI",
    "ticker": "MSFT",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 56
   },
   {
    "name": "Google News: Microsoft on reuters.com",
    "ticker": "MSFT",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 6
   },
   {
    "name": "Google News: Microsoft on bloomberg.com",
    "ticker": "MSFT",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 10
   },
   {
    "name": "Google News: Microsoft on wsj.com",
    "ticker": "MSFT",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 8
   },
   {
    "name": "Google News: Microsoft on ft.com",
    "ticker": "MSFT",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 6
   },
   {
    "name": "Google News: Microsoft on cnbc.com",
    "ticker": "MSFT",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 1
   },
   {
    "name": "Google News: Microsoft on theinformation.com",
    "ticker": "MSFT",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 2
   },
   {
    "name": "https://blogs.microsoft.com/feed/",
@@ -94,8 +94,8 @@
   {
    "name": "The Register",
    "ticker": "MSFT",
-   "ok": false,
-   "error": "HTTP Error 403: Forbidden"
+   "ok": true,
+   "count": 8
   },
   {
    "name": "SEC EDGAR",
