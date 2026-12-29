@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T02:19:01Z",
+ "updatedAt": "2026-12-29T09:57:10Z",
  "sources": [
   {
    "name": "Google News: Microsoft",
@@ -11,55 +11,55 @@
    "name": "Google News: MSFT stock",
    "ticker": "MSFT",
    "ok": true,
-   "count": 74
+   "count": 88
   },
   {
    "name": "Google News: Microsoft Azure",
    "ticker": "MSFT",
    "ok": true,
-   "count": 47
+   "count": 46
   },
   {
    "name": "Google News: Microsoft Copilot OR OpenAI",
    "ticker": "MSFT",
    "ok": true,
-   "count": 49
+   "count": 56
   },
   {
    "name": "Google News: Microsoft on reuters.com",
    "ticker": "MSFT",
    "ok": true,
-   "count": 25
+   "count": 12
   },
   {
    "name": "Google News: Microsoft on bloomberg.com",
    "ticker": "MSFT",
    "ok": true,
-   "count": 17
+   "count": 14
   },
   {
    "name": "Google News: Microsoft on wsj.com",
    "ticker": "MSFT",
    "ok": true,
-   "count": 10
+   "count": 7
   },
   {
    "name": "Google News: Microsoft on ft.com",
    "ticker": "MSFT",
    "ok": true,
-   "count": 10
+   "count": 11
   },
   {
    "name": "Google News: Microsoft on cnbc.com",
    "ticker": "MSFT",
    "ok": true,
-   "count": 4
+   "count": 5
   },
   {
    "name": "Google News: Microsoft on theinformation.com",
    "ticker": "MSFT",
    "ok": true,
-   "count": 7
+   "count": 6
   },
   {
    "name": "https://blogs.microsoft.com/feed/",
@@ -95,7 +95,7 @@
    "name": "The Register",
    "ticker": "MSFT",
    "ok": true,
-   "count": 7
+   "count": 6
   },
   {
    "name": "SEC EDGAR",
@@ -106,18 +106,14 @@
  ],
  "prices": {
   "MSFT": {
-   "price": 466.63,
-   "date": "2026-12-24",
+   "price": 463.73,
+   "date": "2026-12-28",
    "source": "Yahoo Finance",
-   "d1": 1.4,
-   "d5": 6.25,
-   "m1": -5.95,
-   "ytd": -3.51,
+   "d1": -0.62,
+   "d5": 2.56,
+   "m1": -5.35,
+   "ytd": -4.11,
    "series": [
-    {
-     "d": "2026-06-23",
-     "c": 373.94
-    },
     {
      "d": "2026-06-24",
      "c": 365.46
@@ -633,6 +629,10 @@
     {
      "d": "2026-12-24",
      "c": 466.63
+    },
+    {
+     "d": "2026-12-28",
+     "c": 463.73
     }
    ]
   }
