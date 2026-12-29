@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T09:57:10Z",
+ "updatedAt": "2026-12-29T17:53:11Z",
  "sources": [
   {
    "name": "Google News: Microsoft",
@@ -11,7 +11,7 @@
    "name": "Google News: MSFT stock",
    "ticker": "MSFT",
    "ok": true,
-   "count": 88
+   "count": 100
   },
   {
    "name": "Google News: Microsoft Azure",
@@ -29,37 +29,37 @@
    "name": "Google News: Microsoft on reuters.com",
    "ticker": "MSFT",
    "ok": true,
-   "count": 12
+   "count": 18
   },
   {
    "name": "Google News: Microsoft on bloomberg.com",
    "ticker": "MSFT",
    "ok": true,
-   "count": 14
+   "count": 24
   },
   {
    "name": "Google News: Microsoft on wsj.com",
    "ticker": "MSFT",
    "ok": true,
-   "count": 7
+   "count": 12
   },
   {
    "name": "Google News: Microsoft on ft.com",
    "ticker": "MSFT",
    "ok": true,
-   "count": 11
+   "count": 16
   },
   {
    "name": "Google News: Microsoft on cnbc.com",
    "ticker": "MSFT",
    "ok": true,
-   "count": 5
+   "count": 10
   },
   {
    "name": "Google News: Microsoft on theinformation.com",
    "ticker": "MSFT",
    "ok": true,
-   "count": 6
+   "count": 9
   },
   {
    "name": "https://blogs.microsoft.com/feed/",
@@ -106,18 +106,14 @@
  ],
  "prices": {
   "MSFT": {
-   "price": 463.73,
-   "date": "2026-12-28",
+   "price": 460.31,
+   "date": "2026-12-29",
    "source": "Yahoo Finance",
-   "d1": -0.62,
-   "d5": 2.56,
-   "m1": -5.35,
-   "ytd": -4.11,
+   "d1": -0.74,
+   "d5": 0.34,
+   "m1": -6.6,
+   "ytd": -4.82,
    "series": [
-    {
-     "d": "2026-06-24",
-     "c": 365.46
-    },
     {
      "d": "2026-06-25",
      "c": 352.83
@@ -633,6 +629,10 @@
     {
      "d": "2026-12-28",
      "c": 463.73
+    },
+    {
+     "d": "2026-12-29",
+     "c": 460.31
     }
    ]
   }
