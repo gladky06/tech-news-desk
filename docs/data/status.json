@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T22:07:23Z",
+ "updatedAt": "2027-01-01T03:09:42Z",
  "sources": [
   {
    "name": "Google News: Microsoft",
@@ -17,7 +17,7 @@
    "name": "Google News: Microsoft Azure",
    "ticker": "MSFT",
    "ok": true,
-   "count": 46
+   "count": 48
   },
   {
    "name": "Google News: Microsoft Copilot OR OpenAI",
@@ -29,37 +29,37 @@
    "name": "Google News: Microsoft on reuters.com",
    "ticker": "MSFT",
    "ok": true,
-   "count": 24
+   "count": 16
   },
   {
    "name": "Google News: Microsoft on bloomberg.com",
    "ticker": "MSFT",
    "ok": true,
-   "count": 31
+   "count": 43
   },
   {
    "name": "Google News: Microsoft on wsj.com",
    "ticker": "MSFT",
    "ok": true,
-   "count": 17
+   "count": 15
   },
   {
    "name": "Google News: Microsoft on ft.com",
    "ticker": "MSFT",
    "ok": true,
-   "count": 17
+   "count": 19
   },
   {
    "name": "Google News: Microsoft on cnbc.com",
    "ticker": "MSFT",
    "ok": true,
-   "count": 24
+   "count": 25
   },
   {
    "name": "Google News: Microsoft on theinformation.com",
    "ticker": "MSFT",
    "ok": true,
-   "count": 14
+   "count": 10
   },
   {
    "name": "https://blogs.microsoft.com/feed/",
@@ -94,8 +94,8 @@
   {
    "name": "The Register",
    "ticker": "MSFT",
-   "ok": true,
-   "count": 4
+   "ok": false,
+   "error": "HTTP Error 403: Forbidden"
   },
   {
    "name": "SEC EDGAR",
